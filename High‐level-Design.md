@@ -7,7 +7,7 @@ At startup, MatchBox imports provider classes dynamically from configured packag
 - A 'notify' provider will receive notification of each matched work.
 
 Note that the two different provider types function in slightly different ways:
-- Match providers are crucial to the core functionality of the application. Providers enabled in config are tried sequentially, in user-defined priority order, until either a successful match is found or all providers are exhausted.
+- Match providers are crucial to the core functionality of the application. Providers enabled in config are tried sequentially, in user-defined priority order, until either a successful match is found or all providers are exhausted. The combination of priority values and the `retrigger_time` config option are key to striking a successful balance of matching accuracy vs. cost.
 - Notify providers are to be configured based entirely on user preference and simply act as a means of passing on the data from the match provider. All enabled notify providers will be notified by MatchBox after a successful match.
 
 Each application cycle performs:
