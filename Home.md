@@ -2,8 +2,6 @@ MatchBox listens to an audio source of your choice, tries to identify the curren
 
 Originally designed as a means to 'scrobble' my vinyl records to last.fm, it now adopts a modular design, allowing numerous services to be notified upon a successful match of a track.
 
-------------------------------------------------------------------------
-
 # What it does
 
 -   Records a short audio sample from the default input device.
