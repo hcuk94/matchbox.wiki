@@ -36,3 +36,22 @@ Integrating with ListenBrainz is simple and requires just your User Token, which
 Simply paste your user token into the ListenBrainz section of your config.py (and set enabled to True).
 
 # Telegram
+
+Telegram is an instant messaging app with extensive bot functionality, such that it is possible to easily configure a bot which will send your MatchBox matches in a message to a user or channel of your choosing.
+
+You will need a Telegram Bot, which can be created by searching for @Botfather on Telegram, and following the steps to create a new bot. You will then be sent the API Key for this bot, which you can paste into the `api_key` field for Telegram in your `config.py`.
+
+You will also need to specify which users or group chats you'd like MatchBox to message with your matched tracks:
+- For an individual, message @IDBot on Telegram with `/getid` and it will respond with your ID.
+- For a group chat, invite @IDBot to your Telegram group, message `/getgroupid` in the group and @IDBot will respond with your group's ID.
+You can then paste the ID of your choice into the `send_to_ids` config for Telegram in your `config.py`
+
+To message multiple users/groups on match, you can simply add more to `send_to_ids`:
+```
+'send_to_ids': [
+    '1234567890',
+    '0987654321'
+],
+```
+
+You can configure the Telegram message format by editing the `message_format` field.
