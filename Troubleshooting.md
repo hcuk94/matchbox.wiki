@@ -1,15 +1,15 @@
-### config module not found
+## config module not found
 
 Ensure:
 
     config_sample.py → config.py
 
-### PyAudio installation issues
+## PyAudio installation issues
 
 PyAudio depends on **PortAudio** and may require system audio libraries
 to be installed, especially on Mac devices.
 
-### No tracks detected
+## No tracks detected
 
 Check:
 
@@ -18,7 +18,7 @@ Check:
 -   provider credentials
 -   provider priority configuration
 
-### Notifications not appearing
+## Notifications not appearing
 
 Verify:
 
