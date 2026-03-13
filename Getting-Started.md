@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 As a python application, Matchbox is pretty flexible in terms of where you want to run it. My personal setup uses a Raspberry Pi Model 3B with a USB audio card for the input.
 
@@ -14,9 +14,7 @@ Python dependencies:
 -   pylast
 -   pylistenbrainz
 
-------------------------------------------------------------------------
-
-# Installation
+## Installation
 
 Clone the repository and install dependencies:
 
@@ -57,9 +55,7 @@ python main.py
 ```
 Consider running as a service to avoid the need to manually start/monitor the application.
 
-------------------------------------------------------------------------
-
-# Usage
+## Usage
 
 1.  Configure at least one **match provider**
 2.  Configure at least one **notify provider**
