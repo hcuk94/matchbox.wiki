@@ -15,3 +15,5 @@ Each cycle performs:
 Process:
 
     Audio Input → Recorder → Silence Detection → Match Provider → Track Result → Notify Providers
+
+<img width="497" height="557" alt="matchbox-flow" src="https://github.com/user-attachments/assets/621a300b-c9e9-4560-837f-8a1e837bcf83" />
