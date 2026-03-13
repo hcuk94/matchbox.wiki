@@ -15,4 +15,5 @@ Each cycle performs:
 6.  Repeat
 
 Process:
+
     Audio Input → Recorder → Silence Detection → Match Provider → Track Result → Notify Providers
