@@ -1,5 +1,3 @@
-## High‑level design
-
 At startup, MatchBox imports provider classes dynamically from
 configured package directories:
 - A 'match' provider is a service which receives recorded audio and attempts to match it to a known musical work.
